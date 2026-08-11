@@ -1,0 +1,29 @@
+Total articles: 44898
+Real: 21417 | Fake: 23481
+Missing values:
+title      0
+text       0
+subject    0
+date       0
+label      0
+dtype: int64
+Saved class_balance.png
+
+Subject distribution by label (leakage check):
+label                0     1
+subject                     
+Government News      0  1570
+Middle-east          0   778
+News                 0  9050
+US_News              0   783
+left-news            0  4459
+politics             0  6841
+politicsNews     11272     0
+worldnews        10145     0
+Saved subject_leakage.png -- confirms subject column leaks the label; excluded from features
+Saved word_count_distribution.png
+
+Avg word count - Real: 385.6
+Avg word count - Fake: 423.2
+Saved wordcloud_real.png
+Saved wordcloud_fake.png
