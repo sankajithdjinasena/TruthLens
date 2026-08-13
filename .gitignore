@@ -1,2 +1,4 @@
 gitbash_command.txt
 venv
+*.pkl
+*.keras
